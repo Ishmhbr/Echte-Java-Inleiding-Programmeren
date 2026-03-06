@@ -1,0 +1,29 @@
+type: edu
+files:
+  - name: test/Tests.java
+    visible: false
+    learner_created: false
+  - name: src/PositiveAverage.java
+    visible: true
+    placeholders:
+      - offset: 111
+        length: 23
+        placeholder_text: // Write your code here
+        initial_state:
+          length: 23
+          offset: 111
+        initialized_from_dependency: false
+        encrypted_possible_answer: "Scanner scanner = new Scanner(System.in);\n\n    \
+      \    int sumOfNumbers = 0;\n        int amountOfNumbers = 0;\n\n        while\
+      \ (true) {\n            int number = scanner.nextInt();\n\n            if (number\
+      \ == 0) {\n                break;\n            } else if (number < 0) {\n  \
+      \              continue;\n            }\n\n            sumOfNumbers = sumOfNumbers\
+      \ + number;\n            amountOfNumbers++;\n        }\n        scanner.close();\n\
+      \        \n        if (amountOfNumbers == 0) {\n            System.out.println(\"\
+      Cannot calculate the average\");\n        } else {\n            System.out.println((1.0\
+      \ * sumOfNumbers) / amountOfNumbers);\n        }"
+        selected: false
+        status: Unchecked
+    learner_created: false
+status: Unchecked
+record: -1

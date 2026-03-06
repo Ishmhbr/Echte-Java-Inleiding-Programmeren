@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.linked.project.id=":Calculating_with_Numbers-Multiplication_Formula" external.linked.project.path="$MODULE_DIR$/../../../../Calculating with Numbers/Multiplication Formula" external.root.project.path="$MODULE_DIR$/../../../.." external.system.id="GRADLE" external.system.module.group="Practice_exercises_week_1" external.system.module.version="unspecified" type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$/../../../../Calculating with Numbers/Multiplication Formula">
+      <excludeFolder url="file://$MODULE_DIR$/../../../../Calculating with Numbers/Multiplication Formula/.gradle" />
+      <excludeFolder url="file://$MODULE_DIR$/../../../../Calculating with Numbers/Multiplication Formula/build" />
+      <excludeFolder url="file://$MODULE_DIR$/../../../../Calculating with Numbers/Multiplication Formula/out" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

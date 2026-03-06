@@ -1,0 +1,27 @@
+type: edu
+files:
+  - name: src/SquaresSum.java
+    visible: true
+    placeholders:
+      - offset: 106
+        length: 23
+        placeholder_text: // Write your code here
+        initial_state:
+          length: 23
+          offset: 106
+        initialized_from_dependency: false
+        encrypted_possible_answer: "Scanner scanner = new Scanner(System.in);\n      \
+      \  \n        int sumOfSquares = 0;\n        \n        while (true) {\n     \
+      \       System.out.println(\"Give a number:\");\n            int number = scanner.nextInt();\n\
+      \            \n            if (number == 0) {\n                break;\n    \
+      \        }\n            \n            sumOfSquares = sumOfSquares + number *\
+      \ number;\n        }\n        scanner.close();\n        \n        System.out.println(\"\
+      Sum of the squares: \" + sumOfSquares);"
+        selected: false
+        status: Unchecked
+    learner_created: false
+  - name: test/SquaresSumTest.java
+    visible: false
+    learner_created: false
+status: Unchecked
+record: -1

@@ -1,0 +1,33 @@
+type: edu
+custom_name: 'Larger Than or Equal To '
+files:
+  - name: src/LargerNumber.java
+    visible: true
+    placeholders:
+      - offset: 108
+        length: 549
+        placeholder_text: // Write your code here
+        initial_state:
+          length: 23
+          offset: 108
+        initialized_from_dependency: false
+        encrypted_possible_answer: "Scanner scanner = new Scanner(System.in);\n      \
+      \  \n        System.out.println(\"Give the first number:\");\n        int firstNumber\
+      \ = scanner.nextInt();\n        System.out.println(\"Give the second number:\"\
+      );\n        int secondNumber = scanner.nextInt();\n        scanner.close();\n\
+      \        \n        if (firstNumber > secondNumber) {\n            System.out.println(\"\
+      Greater number is: \" + firstNumber);\n        } else if (secondNumber > firstNumber)\
+      \ {\n            System.out.println(\"Greater number is: \" + secondNumber);\n\
+      \        } else {\n            System.out.println(\"The numbers are equal!\"\
+      );\n        }"
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: test/LargerNumberTest.java
+    visible: false
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Fri, 06 Mar 2026 12:03:40 UTC"
+record: -1

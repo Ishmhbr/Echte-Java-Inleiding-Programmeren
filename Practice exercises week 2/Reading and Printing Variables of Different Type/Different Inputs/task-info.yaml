@@ -1,0 +1,31 @@
+type: edu
+files:
+  - name: src/Inputs.java
+    visible: true
+    placeholders:
+      - offset: 94
+        length: 591
+        placeholder_text: // Write your code here
+        initial_state:
+          length: 23
+          offset: 102
+        initialized_from_dependency: false
+        encrypted_possible_answer: "Scanner scanner = new Scanner(System.in);\n\n    \
+      \    System.out.println(\"Please enter a boolean:\");\n        boolean booleanValue\
+      \ = scanner.nextBoolean();\n        System.out.println(\"Please enter the first\
+      \ double:\");\n        double firstDouble = scanner.nextDouble();\n        System.out.println(\"\
+      Please enter the second double:\");\n        double secondDouble = scanner.nextDouble();\n\
+      \        scanner.close();    \n            \n        System.out.println(\"The\
+      \ value of the boolean input: \" + booleanValue);\n        System.out.println(\"\
+      The sum of the double inputs: \" + (firstDouble + secondDouble));"
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: test/InputsTests.java
+    visible: false
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Fri, 06 Mar 2026 11:24:47 UTC"
+record: -1

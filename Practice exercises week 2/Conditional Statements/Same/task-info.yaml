@@ -1,0 +1,27 @@
+type: edu
+files:
+  - name: src/ComparingStrings.java
+    visible: true
+    placeholders:
+      - offset: 112
+        length: 23
+        placeholder_text: // Write your code here
+        initial_state:
+          length: 23
+          offset: 112
+        initialized_from_dependency: false
+        encrypted_possible_answer: "Scanner scanner = new Scanner(System.in);\n      \
+      \  \n        System.out.println(\"Enter the first string:\");\n        String\
+      \ firstText = scanner.nextLine();\n        System.out.println(\"Enter the second\
+      \ string:\");\n        String secondText = scanner.nextLine();\n        scanner.close();\n\
+      \        \n        if (firstText.equals(secondText)) {\n            System.out.println(\"\
+      Same\");\n        } else {\n            System.out.println(\"Different\");\n\
+      \        }"
+        selected: false
+        status: Unchecked
+    learner_created: false
+  - name: test/ComparingStringsTest.java
+    visible: false
+    learner_created: false
+status: Unchecked
+record: -1

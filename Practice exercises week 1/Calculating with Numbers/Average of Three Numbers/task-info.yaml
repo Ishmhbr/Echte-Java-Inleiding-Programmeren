@@ -1,0 +1,30 @@
+type: edu
+files:
+  - name: src/Average.java
+    visible: true
+    placeholders:
+      - offset: 103
+        length: 453
+        placeholder_text: // Write your solution here
+        initial_state:
+          length: 27
+          offset: 103
+        initialized_from_dependency: false
+        encrypted_possible_answer: "Scanner scanner = new Scanner(System.in);\n\n    \
+      \    System.out.println(\"Give the first number:\");\n        int first = scanner.nextInt();\n\
+      \        System.out.println(\"Give the second number:\");\n        int second\
+      \ = scanner.nextInt();\n        System.out.println(\"Give the third number:\"\
+      );\n        int third = scanner.nextInt();\n\n        System.out.println(\"\
+      The average is \" + (1.0 * (first + second + third)) / 3);\n        \n     \
+      \   scanner.close();"
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: test/AverageTest.java
+    visible: false
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Fri, 06 Mar 2026 10:45:12 UTC"
+record: -1

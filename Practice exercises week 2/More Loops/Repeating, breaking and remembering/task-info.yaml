@@ -1,0 +1,29 @@
+type: edu
+files:
+  - name: src/MultipleSteps.java
+    visible: true
+    placeholders:
+      - offset: 109
+        length: 23
+        placeholder_text: // Write your code here
+        initial_state:
+          length: 23
+          offset: 109
+        initialized_from_dependency: false
+        encrypted_possible_answer: "Scanner scanner = new Scanner(System.in);\n\n    \
+      \    System.out.println(\"Give numbers:\");\n\n        int sum = 0;\n      \
+      \  int amountOfNumbers = 0;\n        while (true) {\n            int number\
+      \ = scanner.nextInt();\n\n            if (number == -1) {\n                System.out.println(\"\
+      Thx! Bye!\");\n                break;\n            }\n\n            sum = sum\
+      \ + number;\n            amountOfNumbers++;\n        }\n        scanner.close();\n\
+      \        \n        System.out.println(\"Sum: \" + sum);\n        System.out.println(\"\
+      Numbers: \" + amountOfNumbers);\n        System.out.println(\"Average: \" +\
+      \ (1.0 * sum) / amountOfNumbers);"
+        selected: false
+        status: Unchecked
+    learner_created: false
+  - name: test/MultipleStepsTest.java
+    visible: false
+    learner_created: false
+status: Unchecked
+record: -1

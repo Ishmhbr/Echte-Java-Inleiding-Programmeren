@@ -1,0 +1,28 @@
+type: edu
+files:
+  - name: src/Multiplication.java
+    visible: true
+    placeholders:
+      - offset: 110
+        length: 372
+        placeholder_text: // Write your solution here
+        initial_state:
+          length: 27
+          offset: 110
+        initialized_from_dependency: false
+        encrypted_possible_answer: "Scanner scanner = new Scanner(System.in);\n\n    \
+      \    System.out.println(\"Give the first number:\");\n        int first = scanner.nextInt();\n\
+      \        System.out.println(\"Give the second number:\");\n        int second\
+      \ = scanner.nextInt();\n\n        System.out.println(first + \" * \" + second\
+      \ + \" = \" + (first * second));\n        \n        scanner.close();"
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: test/MultiplicationTest.java
+    visible: false
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 04 Mar 2026 09:47:41 UTC"
+record: -1

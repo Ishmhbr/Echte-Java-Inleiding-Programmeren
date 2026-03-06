@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.linked.project.id=":Repeating_Functionality-Sum_of_Squares" external.linked.project.path="$MODULE_DIR$/../../../../Repeating Functionality/Sum of Squares" external.root.project.path="$MODULE_DIR$/../../../.." external.system.id="GRADLE" external.system.module.group="Practice_exercises_week_2" external.system.module.version="unspecified" type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$/../../../../Repeating Functionality/Sum of Squares">
+      <excludeFolder url="file://$MODULE_DIR$/../../../../Repeating Functionality/Sum of Squares/.gradle" />
+      <excludeFolder url="file://$MODULE_DIR$/../../../../Repeating Functionality/Sum of Squares/build" />
+      <excludeFolder url="file://$MODULE_DIR$/../../../../Repeating Functionality/Sum of Squares/out" />
+    </content>
+    <orderEntry type="jdk" jdkName="jbr-21" jdkType="JavaSDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

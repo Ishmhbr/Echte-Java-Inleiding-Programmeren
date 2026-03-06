@@ -1,0 +1,25 @@
+type: edu
+files:
+  - name: src/AgeChecking.java
+    visible: true
+    placeholders:
+      - offset: 107
+        length: 23
+        placeholder_text: // Write your code here
+        initial_state:
+          length: 23
+          offset: 107
+        initialized_from_dependency: false
+        encrypted_possible_answer: "Scanner scanner = new Scanner(System.in);\n\n    \
+      \    System.out.println(\"How old are you?\");\n        int age = scanner.nextInt();\n\
+      \        scanner.close();\n        \n        if (age >= 0 && age <= 120) {\n\
+      \            System.out.println(\"OK\");\n        } else {\n            System.out.println(\"\
+      Impossible!\");\n        }"
+        selected: false
+        status: Unchecked
+    learner_created: false
+  - name: test/AgeCheckingTests.java
+    visible: false
+    learner_created: false
+status: Unchecked
+record: -1

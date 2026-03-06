@@ -1,0 +1,30 @@
+type: edu
+files:
+  - name: test/GreetingTest.java
+    visible: false
+    learner_created: false
+  - name: src/Greeting.java
+    visible: true
+    placeholders:
+      - offset: 156
+        length: 152
+        placeholder_text: // Write your answer here
+        initial_state:
+          length: 25
+          offset: 156
+        initialized_from_dependency: false
+        encrypted_possible_answer: |-
+          System.out.println("What's your name?");
+                  String name = scanner.nextLine();
+          
+                  System.out.println("Hi " + name);
+          
+                  scanner.close();
+        selected: true
+        status: Solved
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 04 Mar 2026 08:41:05 UTC"
+record: -1

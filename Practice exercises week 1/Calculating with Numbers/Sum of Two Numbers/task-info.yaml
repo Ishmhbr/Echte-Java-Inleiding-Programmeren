@@ -1,0 +1,34 @@
+type: edu
+files:
+  - name: src/Sum.java
+    visible: true
+    placeholders:
+      - offset: 99
+        length: 334
+        placeholder_text: // Write your solution here
+        initial_state:
+          length: 27
+          offset: 99
+        initialized_from_dependency: false
+        encrypted_possible_answer: |-
+          Scanner scanner = new Scanner(System.in);
+          
+                  System.out.println("Give the first number:");
+                  int first = scanner.nextInt();
+                  System.out.println("Give the second number:");
+                  int second = scanner.nextInt();
+          
+                  System.out.println("The sum of the numbers is " + (first + second));
+          
+                  scanner.close();
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: test/SumTest.java
+    visible: false
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 04 Mar 2026 09:40:48 UTC"
+record: -1

@@ -1,0 +1,28 @@
+type: edu
+files:
+  - name: src/Adulthood.java
+    visible: true
+    placeholders:
+      - offset: 105
+        length: 314
+        placeholder_text: // Write your code here
+        initial_state:
+          length: 23
+          offset: 105
+        initialized_from_dependency: false
+        encrypted_possible_answer: "Scanner scanner = new Scanner(System.in);\n      \
+      \  \n        System.out.println(\"How old are you?\");\n        int age = scanner.nextInt();\n\
+      \        scanner.close();\n\n        if (age >= 18) {\n            System.out.println(\"\
+      You are an adult\");\n        } else {\n            System.out.println(\"You\
+      \ are not an adult\");\n        }"
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: test/AdulthoodTest.java
+    visible: false
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Fri, 06 Mar 2026 11:59:36 UTC"
+record: -1

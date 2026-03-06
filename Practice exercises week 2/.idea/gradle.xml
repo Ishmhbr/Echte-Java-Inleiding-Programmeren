@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="delegatedBuild" value="false" />
+        <option name="distributionType" value="WRAPPED" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/Conditional Statements/Adulthood" />
+            <option value="$PROJECT_DIR$/Conditional Statements/Checking the Age" />
+            <option value="$PROJECT_DIR$/Conditional Statements/Larger Than or Equal To" />
+            <option value="$PROJECT_DIR$/Conditional Statements/Orwell" />
+            <option value="$PROJECT_DIR$/Conditional Statements/Same" />
+            <option value="$PROJECT_DIR$/Conditional Statements/Speeding Ticket" />
+            <option value="$PROJECT_DIR$/More Loops/Counting" />
+            <option value="$PROJECT_DIR$/More Loops/Counting to hundred" />
+            <option value="$PROJECT_DIR$/More Loops/Factorial" />
+            <option value="$PROJECT_DIR$/More Loops/Repeating, breaking and remembering" />
+            <option value="$PROJECT_DIR$/More Loops/Sum of a sequence" />
+            <option value="$PROJECT_DIR$/Reading and Printing Variables of Different Type/Different Inputs" />
+            <option value="$PROJECT_DIR$/Reading and Printing Variables of Different Type/Formatted Printing" />
+            <option value="$PROJECT_DIR$/Repeating Functionality/Average of Numbers" />
+            <option value="$PROJECT_DIR$/Repeating Functionality/Average of Positive" />
+            <option value="$PROJECT_DIR$/Repeating Functionality/Carry On" />
+            <option value="$PROJECT_DIR$/Repeating Functionality/Only Positives" />
+            <option value="$PROJECT_DIR$/Repeating Functionality/Sum of Squares" />
+            <option value="$PROJECT_DIR$/util" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

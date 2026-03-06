@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="delegatedBuild" value="false" />
+        <option name="distributionType" value="WRAPPED" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/Calculating with Numbers/Average of Three Numbers" />
+            <option value="$PROJECT_DIR$/Calculating with Numbers/Multiplication Formula" />
+            <option value="$PROJECT_DIR$/Calculating with Numbers/Seconds in a Day" />
+            <option value="$PROJECT_DIR$/Calculating with Numbers/Sum of Two Numbers" />
+            <option value="$PROJECT_DIR$/First Programming Code/Hello World" />
+            <option value="$PROJECT_DIR$/Printing/Goodbye" />
+            <option value="$PROJECT_DIR$/Printing/Multiple Lines" />
+            <option value="$PROJECT_DIR$/Reading Input/Greeting" />
+            <option value="$PROJECT_DIR$/Reading Input/Message" />
+            <option value="$PROJECT_DIR$/Variables/Recipe" />
+            <option value="$PROJECT_DIR$/util" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

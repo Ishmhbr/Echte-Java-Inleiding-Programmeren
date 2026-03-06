@@ -1,0 +1,29 @@
+type: edu
+files:
+  - name: src/Message.java
+    visible: true
+    placeholders:
+      - offset: 204
+        length: 100
+        placeholder_text: // Write your answer here
+        initial_state:
+          length: 25
+          offset: 204
+        initialized_from_dependency: false
+        encrypted_possible_answer: |-
+          String message = scanner.nextLine();
+          
+                  System.out.println(message);
+          
+                  scanner.close();
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: test/MessageTest.java
+    visible: false
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 04 Mar 2026 08:38:03 UTC"
+record: -1

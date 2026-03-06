@@ -1,0 +1,27 @@
+type: edu
+files:
+  - name: src/SpeedingTicket.java
+    visible: true
+    placeholders:
+      - offset: 110
+        length: 240
+        placeholder_text: // Write your code here
+        initial_state:
+          length: 23
+          offset: 110
+        initialized_from_dependency: false
+        encrypted_possible_answer: "Scanner scanner = new Scanner(System.in);\n      \
+      \  \n        System.out.println(\"Give speed:\");\n        int speed = scanner.nextInt();\n\
+      \        scanner.close();\n        \n        if (speed > 120) {\n          \
+      \  System.out.println(\"Speeding ticket!\");\n        }"
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: test/SpeedingTicketTest.java
+    visible: false
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Fri, 06 Mar 2026 11:38:13 UTC"
+record: -1

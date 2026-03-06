@@ -1,0 +1,24 @@
+type: output
+files:
+  - name: test/output.txt
+    visible: false
+    learner_created: false
+  - name: src/Goodbye.java
+    visible: true
+    placeholders:
+      - offset: 74
+        length: 58
+        placeholder_text: // Answer comes here
+        initial_state:
+          length: 20
+          offset: 74
+        initialized_from_dependency: false
+        encrypted_possible_answer: '  System.out.println("Goodbye! I hope to see you again.");'
+        selected: true
+        status: Solved
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 04 Mar 2026 08:22:07 UTC"
+record: -1

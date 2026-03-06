@@ -1,0 +1,25 @@
+type: edu
+files:
+  - name: src/CarryOn.java
+    visible: true
+    placeholders:
+      - offset: 103
+        length: 23
+        placeholder_text: // Write your code here
+        initial_state:
+          length: 23
+          offset: 103
+        initialized_from_dependency: false
+        encrypted_possible_answer: "Scanner scanner = new Scanner(System.in);\n      \
+      \  \n        while (true) {\n            System.out.println(\"Shall we carry\
+      \ on?\");\n            \n            String reply = scanner.nextLine();\n  \
+      \          if (reply.equals(\"no\")) {\n                break;\n           \
+      \ }\n        }\n        scanner.close();    "
+        selected: false
+        status: Unchecked
+    learner_created: false
+  - name: test/CarryOnTest.java
+    visible: false
+    learner_created: false
+status: Unchecked
+record: -1

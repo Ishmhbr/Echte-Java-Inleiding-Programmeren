@@ -1,0 +1,24 @@
+type: output
+files:
+  - name: src/HelloWorld.java
+    visible: true
+    placeholders:
+      - offset: 78
+        length: 35
+        placeholder_text: // Your code comes here
+        initial_state:
+          length: 23
+          offset: 79
+        initialized_from_dependency: false
+        encrypted_possible_answer: System.out.println("Hello World!");
+        selected: false
+        status: Solved
+    learner_created: false
+  - name: test/output.txt
+    visible: false
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 04 Mar 2026 08:10:31 UTC"
+record: -1

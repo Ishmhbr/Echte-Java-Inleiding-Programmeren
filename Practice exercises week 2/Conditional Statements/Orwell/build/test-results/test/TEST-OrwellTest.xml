@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="OrwellTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-03-06T11:43:29.870Z" hostname="LAPTOP-IEJOQ1AB" time="0.01">
+  <properties/>
+  <testcase name="testCase1" classname="OrwellTest" time="0.007"/>
+  <testcase name="testCase2" classname="OrwellTest" time="0.001"/>
+  <testcase name="testCase3" classname="OrwellTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

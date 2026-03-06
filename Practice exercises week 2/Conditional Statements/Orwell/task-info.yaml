@@ -1,0 +1,27 @@
+type: edu
+files:
+  - name: src/Orwell.java
+    visible: true
+    placeholders:
+      - offset: 102
+        length: 236
+        placeholder_text: // Write your code here
+        initial_state:
+          length: 23
+          offset: 102
+        initialized_from_dependency: false
+        encrypted_possible_answer: "Scanner scanner = new Scanner(System.in);\n\n    \
+      \    System.out.println(\"Give a number:\");\n        int number = scanner.nextInt();\n\
+      \        scanner.close();\n        \n        if (number == 1984) {\n       \
+      \     System.out.println(\"Orwell\");\n        }"
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: test/OrwellTest.java
+    visible: false
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Fri, 06 Mar 2026 11:43:30 UTC"
+record: -1

@@ -1,0 +1,26 @@
+type: output
+files:
+  - name: test/output.txt
+    visible: false
+    learner_created: false
+  - name: src/Recipe.java
+    visible: true
+    placeholders:
+      - offset: 73
+        length: 55
+        placeholder_text: // Write your solution here
+        initial_state:
+          length: 27
+          offset: 73
+        initialized_from_dependency: false
+        encrypted_possible_answer: |2-
+            int gramsOfMilk = 750;
+                  double kilosOfFlour = 1.5;
+        selected: true
+        status: Solved
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 04 Mar 2026 08:53:36 UTC"
+record: -1

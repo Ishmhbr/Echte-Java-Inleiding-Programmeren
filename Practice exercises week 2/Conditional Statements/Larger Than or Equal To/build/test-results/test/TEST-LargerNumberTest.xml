@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="LargerNumberTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-03-06T12:03:40.251Z" hostname="LAPTOP-IEJOQ1AB" time="0.013">
+  <properties/>
+  <testcase name="testCase1" classname="LargerNumberTest" time="0.008"/>
+  <testcase name="testCase2" classname="LargerNumberTest" time="0.001"/>
+  <testcase name="testCase3" classname="LargerNumberTest" time="0.001"/>
+  <testcase name="testCase4" classname="LargerNumberTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

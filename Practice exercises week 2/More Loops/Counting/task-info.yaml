@@ -1,0 +1,24 @@
+type: edu
+files:
+  - name: src/Counting.java
+    visible: true
+    placeholders:
+      - offset: 104
+        length: 23
+        placeholder_text: // Write your code here
+        initial_state:
+          length: 23
+          offset: 104
+        initialized_from_dependency: false
+        encrypted_possible_answer: "Scanner scanner = new Scanner(System.in);\n      \
+      \  int number = scanner.nextInt();\n        scanner.close();\n        \n   \
+      \     for (int i = 0; i <= number; i++) {\n            System.out.println(i);\n\
+      \        }"
+        selected: false
+        status: Unchecked
+    learner_created: false
+  - name: test/CountingTest.java
+    visible: false
+    learner_created: false
+status: Unchecked
+record: -1

@@ -1,0 +1,27 @@
+type: output
+files:
+  - name: test/output.txt
+    visible: false
+    learner_created: false
+  - name: src/MultipleLines.java
+    visible: true
+    placeholders:
+      - offset: 80
+        length: 175
+        placeholder_text: // Write your solution here
+        initial_state:
+          length: 27
+          offset: 80
+        initialized_from_dependency: false
+        encrypted_possible_answer: |2-
+            System.out.println("Hello, this is your program!");
+                  System.out.println("My presence is only short-lived.");
+                  System.out.println("So I will now say Goodbye!");
+        selected: true
+        status: Solved
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 04 Mar 2026 08:23:42 UTC"
+record: -1
